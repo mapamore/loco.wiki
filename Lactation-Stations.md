@@ -1,15 +1,15 @@
-## Tagging
+# Tagging
 Tags to be used alone, or in combination with each other to indicate the location of lactation stations and or baby-feeding rooms.
 
-### Lactation Stations
+## Lactation Stations
 
 | `baby_feeding` | Description |
 | --- | --- |
 | yes | Unspecified |
-| breast | Breast-feeding only |
+| lactation | Breast-feeding only |
 | bottle | bottle-feeding only |
 
-### Access
+##### Access
 
 | `female` | Description |
 | --- | --- |
@@ -19,6 +19,13 @@ Tags to be used alone, or in combination with each other to indicate the locatio
 | `male` | Description |
 | --- | --- |
 | no | explicitly inaccessible to men |
+
+##### Capacity
+
+| `capacity` | Description |
+| --- | --- |
+| yes | accessible to women |
+| only | explicit access for women only |
 
 
 ### Legal Basis
