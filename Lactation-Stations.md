@@ -6,7 +6,7 @@ Tags to be used alone, or in combination with each other to indicate the locatio
 | `baby_feeding` | Description |
 | --- | --- |
 | yes | Unspecified |
-| lactation | Breast-feeding only |
+| lactation | breast-feeding only |
 | bottle | bottle-feeding only |
 
 ##### Access
